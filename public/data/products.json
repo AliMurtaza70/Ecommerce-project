@@ -1,0 +1,738 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "img": "/icons/product01.png",
+      "imgIcon": "NEW",
+      "title": "Skullcandy - Crusher ANC 2",
+      "desc": "Wireless headphones",
+      "price": 299.99,
+      "oldPrice": 599.98,
+      "about": "Experience powerful, immersive audio with the Skullcandy Crusher ANC 2, featuring advanced noise-canceling technology and deep bass response for wireless listening pleasure. Perfect for music lovers seeking quality sound and comfort.",
+      "measurements": "7.5 x 6.5",
+      "type": "HeadPhones",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "img": "/icons/product02.png",
+      "imgIcon": "NEW",
+      "title": "Beats",
+      "desc": "Studio Pro",
+      "price": 349.99,
+      "oldPrice": 699.98,
+      "about": "Beats Studio Pro headphones deliver premium sound with deep bass and clarity, making them ideal for professional-level music listening and studio-quality audio experiences.",
+      "measurements": "8 x 7",
+      "type": "HeadPhones",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "img": "/icons/product03.png",
+      "imgIcon": "NEW",
+      "title": "Sony - WH-CH720N Wireless",
+      "desc": "Noise Canceling",
+      "price": 149.99,
+      "oldPrice": 299.98,
+      "about": "Sony's WH-CH720N Wireless headphones offer top-tier noise cancellation and high-quality audio, ensuring a distraction-free, immersive listening experience wherever you go.",
+      "measurements": "7.2 x 6.4",
+      "type": "HeadPhones",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "img": "/icons/product04.png",
+      "imgIcon": "NEW",
+      "title": "Skullcandy - Rail True Wireless",
+      "desc": "Earbuds",
+      "price": 79.99,
+      "oldPrice": 159.98,
+      "about": "The Skullcandy Rail True Wireless Earbuds are compact and convenient, delivering powerful sound with wireless freedom. These earbuds are perfect for an on-the-go lifestyle and a snug fit.",
+      "measurements": "2.5 x 2",
+      "type": "Airbuds",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "img": "/icons/product05.png",
+      "imgIcon": "NEW",
+      "title": "Beats",
+      "desc": "Studio Pro",
+      "price": 249.99,
+      "oldPrice": 499.98,
+      "about": "Offering a remarkable audio experience, Beats Studio Pro provides studio-quality sound and robust build quality, designed for high-end music enjoyment.",
+      "measurements": "8 x 7",
+      "type": "Airbuds",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "img": "/icons/product06.png",
+      "imgIcon": "NEW",
+      "title": "JBL Reflect Flow Pro+ Bluetooth",
+      "desc": "Truly Wireless Sports",
+      "price": 179.95,
+      "oldPrice": 359.9,
+      "about": "JBL Reflect Flow Pro+ Bluetooth earphones are designed for athletes, combining waterproof technology with impressive sound quality, perfect for an active, outdoor lifestyle.",
+      "measurements": "2.8 x 2.5",
+      "type": "Airbuds",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "img": "/icons/product07.png",
+      "imgIcon": "NEW",
+      "title": "Bose",
+      "desc": "QuietComfort Headphones",
+      "price": 349.0,
+      "oldPrice": 698.0,
+      "about": "Bose QuietComfort Headphones offer industry-leading noise cancellation and crystal-clear sound, making them ideal for uninterrupted listening in any environment.",
+      "measurements": "8.5 x 7",
+      "type": "HeadPhones",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "img": "/icons/product08.png",
+      "imgIcon": "NEW",
+      "title": "AKG",
+      "desc": "Y600NC Wireless",
+      "price": 349.99,
+      "oldPrice": 699.98,
+      "about": "AKG's Y600NC Wireless headphones provide premium sound quality with active noise-canceling features, designed for discerning listeners who appreciate clarity and rich audio details.",
+      "measurements": "8 x 6.5",
+      "type": "HeadPhones",
+      "responses": [
+        {
+          "userId": 1,
+          "userName": "Alice",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 2,
+          "userName": "Bob",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 3,
+          "userName": "Charlie",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 4,
+          "userName": "Diana",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 5,
+          "userName": "Ethan",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 6,
+          "userName": "Fiona",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 7,
+          "userName": "George",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 8,
+          "userName": "Hannah",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 9,
+          "userName": "Ian",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 10,
+          "userName": "Jasmine",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        },
+        {
+          "userId": 11,
+          "userName": "Kevin",
+          "userProfileImg": "/icons/avatar1.png",
+          "comment": "I bought it 3 weeks ago and now come back just to say “Awesome Product”. I really enjoy it. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupt et quas molestias excepturi sint non provident.",
+          "rating": 5
+        }
+      ]
+    }
+  ],
+  "dateData": [
+    { "id": 1, "date": "02", "about": "Days" },
+    { "id": 2, "date": "12", "about": "Hours" },
+    { "id": 3, "date": "45", "about": "Minutes" },
+    { "id": 4, "date": "05", "about": "Seconds" }
+  ]
+}

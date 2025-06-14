@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import { Box } from "@mui/material";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Page from "./app/dashboard/page.tsx";
+import DetailPage from "./app/dashboard/productDetails/DetailPage.tsx";
+import ProductPage from "./app/productPage/Page.tsx";
+import CartPage from "./app/dashboard/cart/Cart.tsx";
+import Footer from "./app/dashboard/Footer.tsx";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Box>
+        <Routes>
+          <Route path="/" element={<Page />} />
+          <Route path="products" element={<ProductPage />} />
+          <Route path="/products/:id" element={<DetailPage />} />
+          <Route path="/cart" element={<CartPage />}></Route>
+        </Routes>
+      </Box>
+    </BrowserRouter>
   );
 }
 
