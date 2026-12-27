@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { useLocation } from "react-router-dom";
+import React, { useEffect, useState } from "react";
+import { useParams } from "react-router-dom";
 import {
   Box,
   Button,
@@ -227,9 +227,21 @@ const styles = {
 };
 
 export default function DetailPage() {
-  const location = useLocation();
+  const { id } = useParams();
   const { addItem } = useCart();
-  const { productData } = location.state;
+  const [productData, setProductData] = useState<any>(null);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    // Loaded by id so a refresh or a shared link still works
+    fetch("/data/products.json")
+      .then((response) => response.json())
+      .then((data) => {
+        setProductData(data.products.find((item: any) => String(item.id) === id));
+      })
+      .catch((error) => console.error("Error loading product:", error))
+      .finally(() => setIsLoading(false));
+  }, [id]);
   const [value, setValue] = React.useState<number | null>(5);
   const [count, setCount] = useState(1);
   const [sortOption, setSortOption] = useState("Newest");
@@ -252,6 +264,9 @@ export default function DetailPage() {
     { id: 3, date: "45", about: "Minutes" },
     { id: 4, date: "05", about: "Seconds" },
   ];
+  if (isLoading) {
+    return <Typography>Loading...</Typography>;
+  }
   if (!productData) {
     return <Typography>Product not found</Typography>;
   }
