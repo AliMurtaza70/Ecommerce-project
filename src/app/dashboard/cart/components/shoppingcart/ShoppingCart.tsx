@@ -149,29 +149,13 @@ export default function ShoppingCart({
   selectedOption,
   setSelectedOption,
   count,
-  setCount,
+  updateQuantity,
   calculateShippingAdjustment,
   calculateTotalPrice,
   subTotalPrice,
   navigateToNextTab,
   options,
 }) {
-  const handleIncrement = (index: number) => {
-    setCount((prevCounts) => {
-      const newCounts = [...prevCounts];
-      newCounts[index] += 1;
-      return newCounts;
-    });
-  };
-
-  const handleDecrement = (index: number) => {
-    setCount((prevCounts) => {
-      const newCounts = [...prevCounts];
-      newCounts[index] = Math.max(newCounts[index] - 1, 1);
-      return newCounts;
-    });
-  };
-
   const handleOptionChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     setSelectedOption(event.target.value);
   };
@@ -201,9 +185,12 @@ export default function ShoppingCart({
                 product={product}
                 deleteProduct={deleteProduct}
                 count={count[index]}
-                setCount={setCount}
-                handleIncrement={() => handleIncrement(index)}
-                handleDecrement={() => handleDecrement(index)}
+                handleIncrement={() =>
+                  updateQuantity(product.id, product.quantity + 1)
+                }
+                handleDecrement={() =>
+                  updateQuantity(product.id, product.quantity - 1)
+                }
                 subTotalPrice={subTotalPrice[index]}
                 variant={ProjectDetails.ShoppingCart}
               />

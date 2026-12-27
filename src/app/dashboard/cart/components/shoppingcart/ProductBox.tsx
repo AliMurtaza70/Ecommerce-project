@@ -93,7 +93,6 @@ interface ProductBoxProps {
   product: any;
   deleteProduct?: (id: number) => void;
   count?: number;
-  setCount?: (newCount: number[]) => void;
   handleIncrement?: () => void;
   handleDecrement?: () => void;
   subTotalPrice?: number;
@@ -104,7 +103,6 @@ export default function ProductBox({
   product,
   deleteProduct,
   count,
-  setCount,
   handleIncrement,
   handleDecrement,
   subTotalPrice,
@@ -174,7 +172,7 @@ export default function ProductBox({
                   min: 1,
                   style: { textAlign: "center", width: 30 },
                 }}
-                onChange={(e) => setCount?.([Number(e.target.value)])}
+                readOnly
               />
               <IconButton sx={styles.iconButton} onClick={handleIncrement}>
                 <AddIcon />

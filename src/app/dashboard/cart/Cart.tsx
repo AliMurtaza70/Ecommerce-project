@@ -1,5 +1,5 @@
 import { Box, Typography } from "@mui/material";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Navbar from "../../../components/navbar/Navbar.tsx";
 import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
@@ -7,6 +7,7 @@ import ShoppingCart from "./components/shoppingcart/ShoppingCart.tsx";
 import CheckOut from "./components/checkoutDetails/CheckOut.tsx";
 import OrderComplete from "./components/OrderComplete/OrderComplete.tsx";
 import Footer from "../Footer.tsx";
+import { useCart } from "../../../context/CartContext.tsx";
 
 const styles = {
   main: {
@@ -69,44 +70,8 @@ const options = [
 export default function CartPage() {
   const [value, setValue] = React.useState(0);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
-  const [cartProduct, setCartProduct] = useState<any[]>([]);
-  const [count, setCount] = useState<number[]>([]);
-
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        const response = await fetch("/data/cart.json");
-        const data = await response.json();
-        setCartProduct(data);
-        setCount(data.map((product: any) => product.quantity));
-      } catch (error) {
-        console.log("Error fetching cart data:", error);
-      }
-    };
-    fetchData();
-  }, []);
-
-  const deleteProduct = async (productId: string) => {
-    try {
-      const response = await fetch("http://localhost:3000/cart", {
-        method: "DELETE",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ id: productId }),
-      });
-
-      if (response.ok) {
-        const updatedCartResponse = await fetch("/data/cart.json");
-        const updatedCart = await updatedCartResponse.json();
-        setCartProduct(updatedCart);
-      } else {
-        alert("Failed to delete the product.");
-      }
-    } catch (error) {
-      console.error("Error deleting product:", error);
-    }
-  };
+  const { items: cartProduct, updateQuantity, removeItem } = useCart();
+  const count = cartProduct.map((product) => product.quantity);
 
   const subTotalPrice = cartProduct.map(
     (product, index) => product.price * count[index]
@@ -139,10 +104,6 @@ export default function CartPage() {
     return productTotal + shippingAdjustment;
   };
 
-  if (!cartProduct) {
-    return <Box>Loading...</Box>;
-  }
-
   const handleChange = (event: React.SyntheticEvent, newValue: number) => {
     setValue(newValue);
   };
@@ -164,12 +125,12 @@ export default function CartPage() {
           <TabPanel value={value} index={0}>
             <ShoppingCart
               cartProduct={cartProduct}
-              deleteProduct={deleteProduct}
+              deleteProduct={removeItem}
               variant={ProjectDetails}
               selectedOption={selectedOption}
               setSelectedOption={setSelectedOption}
               count={count}
-              setCount={setCount}
+              updateQuantity={updateQuantity}
               calculateShippingAdjustment={calculateShippingAdjustment}
               calculateTotalPrice={calculateTotalPrice}
               subTotalPrice={subTotalPrice}
@@ -192,7 +153,7 @@ export default function CartPage() {
               calculateShippingAdjustment={calculateShippingAdjustment}
             />
           </TabPanel>
-        </Box>
+        </Box>  
       </Box>
       <Footer />
     </>
