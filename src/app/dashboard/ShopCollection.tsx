@@ -1,102 +1,73 @@
-import { Box, Typography } from "@mui/material";
 import React from "react";
-import EastIcon from "@mui/icons-material/East";
+import { Link } from "react-router-dom";
+import { motion } from "motion/react";
+
+const collections = [
+  {
+    title: "Headphones",
+    img: "/icons/third-sec.png",
+    size: "md:row-span-2",
+    position: "object-center",
+  },
+  {
+    title: "Earbuds",
+    img: "/icons/third-sec2.png",
+    size: "",
+    position: "object-right",
+  },
+  {
+    title: "Accessories",
+    img: "/icons/third-sec3.png",
+    size: "",
+    position: "object-right",
+  },
+];
+
+const grid = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.15 } },
+};
+
+const tile = {
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0 },
+};
 
 export default function ShopCollection() {
-  const styles = {
-    parentBox: {
-      display: "flex",
-      flexDirection: "column",
-      paddingTop: "48px",
-      gap: "48px",
-    },
-    heading: {
-      fontFamily: "Poppins",
-      fontSize: "40px",
-      fontWeight: "bold",
-    },
-    boxes: {
-      display: "flex",
-      gap: "24px",
-    },
-    productBox: {
-      position: "relative",
-      width: "548px",
-    },
-    contentBox: {
-      display: "flex",
-      flexDirection: "column",
-      gap: "12px",
-    },
-    productHeading: {
-      fontSize: "34px",
-      fontFamily: "Poppins",
-    },
-    productDesc: {
-      width: "max-content",
-      fontFamily: "Poppins",
-      fontSize: "16px",
-      borderBottom: "1px solid black",
-      display: "flex",
-      alignItems: "center",
-      gap: "8px",
-      cursor: "pointer",
-    },
-    rightBoxes: {
-      display: "flex",
-      flexDirection: "column",
-      gap: "24px",
-    },
-  };
-  const productData = [
-    { id: 1, img: '/icons/third-sec2.png', title: "Earbuds" },
-    { id: 2, img: '/icons/third-sec3.png', title: "Accessories" },
-  ];
   return (
-    <Box sx={styles.parentBox}>
-      <Box>
-        <Typography sx={styles.heading}>Shop Collection</Typography>
-      </Box>
-      <Box sx={styles.boxes}>
-        <Box sx={styles.productBox}>
-          <img src='/icons/third-sec.png' alt="Product Img" />
-          <Box
-            sx={{
-              ...styles.contentBox,
-              position: "absolute",
-              left: "48px",
-              bottom: "48px",
-            }}
-          >
-            <Typography sx={styles.productHeading}>HeadBand</Typography>
-            <Typography sx={styles.productDesc}>
-              Collection <EastIcon />
-            </Typography>
-          </Box>
-        </Box>
-        <Box sx={styles.rightBoxes}>
-          {productData.map((product) => (
-            <Box key={product.id} sx={styles.productBox}>
-              <img src={product.img} alt="Product Img" />
-              <Box
-                sx={{
-                  ...styles.contentBox,
-                  position: "absolute",
-                  left: "32px",
-                  bottom: "40px",
-                }}
-              >
-                <Typography sx={styles.productHeading}>
-                  {product.title}
-                </Typography>
-                <Typography sx={styles.productDesc}>
-                  Collection <EastIcon />
-                </Typography>
-              </Box>
-            </Box>
-          ))}
-        </Box>
-      </Box>
-    </Box>
+    <section className="px-5 pt-16">
+      <h2 className="m-0 mb-8 text-4xl font-semibold tracking-tight">
+        Shop collection
+      </h2>
+
+      <motion.div
+        className="grid auto-rows-[280px] gap-4 md:grid-cols-2"
+        variants={grid}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
+        {collections.map((item) => (
+          <motion.div key={item.title} variants={tile} className={item.size}>
+            <Link
+              to="/products"
+              className="group relative block h-full overflow-hidden rounded-3xl bg-[#f3f4f6] text-black"
+            >
+              <img
+                src={item.img}
+                alt={item.title}
+                className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${item.position}`}
+              />
+              <div className="absolute bottom-6 left-6">
+                <h3 className="m-0 text-3xl font-medium">{item.title}</h3>
+                <span className="text-sm underline underline-offset-4">
+                  Shop now →
+                </span>
+              </div>
+            </Link>
+          </motion.div>
+        ))}
+      </motion.div>
+    </section>
   );
 }
