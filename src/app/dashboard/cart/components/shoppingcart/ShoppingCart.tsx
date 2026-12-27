@@ -177,29 +177,7 @@ export default function ShoppingCart({
   };
 
   const handleCheckout = () => {
-    const updatedProducts = cartProduct.map((product, index) => ({
-      ...product,
-      quantity: count[index],
-    }));
-
-    fetch("http://localhost:3000/cart/update", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(updatedProducts),
-    })
-      .then((response) => response.json())
-      .then((data) => {
-        if (data.message) {
-          console.log("Products updated successfully!");
-        } else {
-          console.log("Failed to update products: " + data.message);
-        }
-      })
-      .catch((error) => {
-        console.error("Error updating products:", error);
-      });
+    navigateToNextTab();
   };
 
   return (
