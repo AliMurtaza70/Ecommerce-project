@@ -20,6 +20,7 @@ import FavoriteBorderIcon from "@mui/icons-material/FavoriteBorder";
 import ReviewBox from "../components/reviewBox/ReviewBox.tsx";
 import NewsLetter from "../NewsLetter.tsx";
 import Footer from "../Footer.tsx";
+import { useCart } from "../../../context/CartContext.tsx";
 
 const styles = {
   top: {
@@ -227,6 +228,7 @@ const styles = {
 
 export default function DetailPage() {
   const location = useLocation();
+  const { addItem } = useCart();
   const { productData } = location.state;
   const [value, setValue] = React.useState<number | null>(5);
   const [count, setCount] = useState(1);
@@ -254,32 +256,14 @@ export default function DetailPage() {
     return <Typography>Product not found</Typography>;
   }
 
-  const handleAddToCart = async () => {
-    const product = {
+  const handleAddToCart = () => {
+    addItem({
       id: productData.id,
       title: productData.title,
       price: productData.price,
       img: productData.img,
       quantity: count,
-    };
-    try {
-      const response = await fetch("http://localhost:3000/cart", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(product),
-      });
-
-      if (response.ok) {
-        console.log("Product added to cart successfully!");
-      } else {
-        const errorMessage = await response.text();
-        console.log(`Failed to add product to cart: ${errorMessage}`);
-      }
-    } catch (error) {
-      console.error("Error adding product to cart:", error);
-    }
+    });
   };
 
   return (
