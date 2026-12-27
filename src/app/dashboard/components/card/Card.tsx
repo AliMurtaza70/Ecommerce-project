@@ -1,172 +1,86 @@
-import { Box, Button, Rating, Typography } from "@mui/material";
-import React from "react";
-import { useNavigate } from "react-router-dom";
-import FavoriteBorderIcon from "@mui/icons-material/FavoriteBorder";
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import { motion } from "motion/react";
+import { useCart } from "../../../../context/CartContext.tsx";
 
-const styles = {
-  card: {
-    display: "flex",
-    gap: "12px",
-    transition: "0.5s all linear",
-  },
-  imgBox: {
-    position: "relative",
-    overflow: "hidden",
-    "&:hover .button": {
-      bottom: "16px",
-      opacity: 1,
-    },
-  },
-  imgIcon: {
-    position: "absolute",
-    top: "16px",
-    left: "16px",
-    width: "67px",
-    height: "24px",
-    backgroundColor: "white",
-    textAlign: "center",
-    fontWeight: "bold",
-    fontSize: "16px",
-    fontFamily: "Poppins",
-  },
-  contentBox: {
-    display: "flex",
-    flexDirection: "column",
-    gap: "4px",
-  },
-  productName: {
-    fontSize: "16px",
-    fontFamily: "Poppins",
-    fontWeight: "bold",
-  },
-  button: {
-    bottom: "-60px",
-    position: "absolute",
-    width: "230px",
-    height: "46px",
-    backgroundColor: "black",
-    color: "white",
-    left: "16px",
-    opacity: 0,
-    transition: "bottom 0.5s ease, opacity 0.5s ease",
-    textTransform: "none",
-    borderRadius: "8px",
-  },
-  rating: {
-    "& .MuiRating-iconFilled": {
-      color: "black",
-    },
-    "& .MuiRating-iconHover": {
-      color: "black",
-    },
-  },
-  about: {
-    display: "-webkit-box",
-    WebkitBoxOrient: "vertical",
-    overflow: "hidden",
-    maxWidth: "230px",
-    WebkitLineClamp: 4,
-    whiteSpace: "normal",
-    fontSize: "14px",
-    color: "#6C7275",
-    fontFamily: "Poppins",
-  },
-  buttonBox: {
-    marginTop: "10px",
-    display: "flex",
-    flexDirection: "column",
-  },
-  varButton: {
-    height: "46px",
-    backgroundColor: "black",
-    color: "white",
-    opacity: 1,
-    borderRadius: "8px",
-    textTransform: "none",
-  },
-  favouriteButton: {
-    border: "0.5px solid black",
-    color: "black",
-    textTransform: "none",
-    fontSize: "18px",
-    fontFamily: "Poppins",
-    fontWeight: "500",
-    letterSpacing: "-0.4px",
-  },
-};
-export default function Card({ data, variant = "small", isHomePage }) {
-  const navigate = useNavigate();
-  const [value, setValue] = React.useState<number | null>(0);
+export default function Card({ data, variant = "small" }) {
+  const { addItem } = useCart();
+  const [isActive, setIsActive] = useState(false);
+  const [hasLifestyle, setHasLifestyle] = useState(false);
 
-  const handleNavigation = () => {
-    if (isHomePage) {
-      navigate(`/products`); // Navigate to products page if on home page
-    } else {
-      navigate(`/products/${data.id}`, { state: { productData: data } });
-    }
+  const isRow = variant === "medium";
+  // Touch screens cannot hover, so the button stays visible there
+  const showButton = isActive || window.matchMedia("(hover: none)").matches;
+  const lifestyleImg = `/icons/life${String(data.id).padStart(2, "0")}.jpg`;
+  const productUrl = `/products/${data.id}`;
+
+  const handleQuickAdd = () => {
+    const { id, title, price, img } = data;
+    addItem({ id, title, price, img, quantity: 1 });
   };
 
   return (
-    <Box>
-      <Box
-        sx={{
-          ...styles.card,
-          flexDirection: variant === "medium" ? "row" : "column",
-        }}
+    <motion.article
+      className={`flex gap-3 ${isRow ? "w-full" : "w-64 shrink-0 flex-col"}`}
+      initial={{ opacity: 0, y: 32 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5, delay: ((data.id - 1) % 4) * 0.1 }}
+    >
+      <div
+        className="relative w-64 shrink-0 self-start overflow-hidden rounded-2xl bg-[#f3f4f6]"
+        onMouseEnter={() => setIsActive(true)}
+        onMouseLeave={() => setIsActive(false)}
+        onFocus={() => setIsActive(true)}
+        onBlur={() => setIsActive(false)}
       >
-        <Box sx={styles.imgBox}>
-          {variant === "small" && (
-            <Button
-              sx={styles.button}
-              variant="contained"
-              className="button"
-              onClick={handleNavigation}
-            >
-              {isHomePage ? "View All Products" : "View Detail"}
-            </Button>
-          )}
-          <img src={data.img} alt="" />
-          <Box sx={styles.imgIcon}>{data.imgIcon}</Box>
-        </Box>
-        <Box sx={styles.contentBox}>
-          <Rating
-            size="medium"
-            sx={styles.rating}
-            value={value}
-            onChange={(event, newValue) => {
-              setValue(newValue);
-            }}
+        <Link to={productUrl}>
+          <img
+            src={data.img}
+            alt={data.title}
+            className="block aspect-[3/4] w-full object-cover"
           />
-          <Typography sx={{ ...styles.productName, lineHeight: "26px" }}>
-            {data.title} <br />
-            {data.desc}
-          </Typography>
-          {(variant === "medium" || variant === "large") && (
-            <Typography sx={styles.about}>{data.about}</Typography>
-          )}
-          <Typography sx={styles.productName}>${data.price}</Typography>
-          {(variant === "medium" || variant === "large") && (
-            <Box sx={styles.buttonBox}>
-              <Button
-                sx={styles.varButton}
-                variant="contained"
-                className="button"
-                onClick={handleNavigation}
-              >
-                View Details
-              </Button>
-              <Button
-                variant="outlined"
-                fullWidth
-                sx={styles.favouriteButton}
-                startIcon={<FavoriteBorderIcon />}
-              >
-                Wishlist
-              </Button>{" "}
-            </Box>
-          )}
-        </Box>
-      </Box>
-    </Box>
+          <img
+            src={lifestyleImg}
+            alt=""
+            onLoad={() => setHasLifestyle(true)}
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
+              isActive && hasLifestyle ? "opacity-100" : "opacity-0"
+            }`}
+          />
+        </Link>
+
+        {data.imgIcon && (
+          <span className="absolute left-4 top-4 rounded bg-white px-3 py-1 text-xs font-bold">
+            {data.imgIcon}
+          </span>
+        )}
+
+        <motion.button
+          type="button"
+          onClick={handleQuickAdd}
+          className="absolute inset-x-4 bottom-4 cursor-pointer rounded-full border-0 bg-black py-3 text-sm font-medium text-white"
+          initial={false}
+          animate={{ y: showButton ? 0 : 70, opacity: showButton ? 1 : 0 }}
+          whileTap={{ scale: 0.95 }}
+          transition={{ type: "spring", stiffness: 400, damping: 25 }}
+        >
+          Quick add
+        </motion.button>
+      </div>
+
+      <div className="flex flex-col gap-1">
+        <Link to={productUrl} className="font-semibold text-black no-underline">
+          {data.title}
+        </Link>
+        <span className="text-sm text-neutral-500">{data.desc}</span>
+        {variant !== "small" && (
+          <p className="m-0 line-clamp-4 max-w-64 text-sm text-neutral-500">
+            {data.about}
+          </p>
+        )}
+        <span className="font-semibold">${data.price}</span>
+      </div>
+    </motion.article>
   );
 }

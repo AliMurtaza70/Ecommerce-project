@@ -27,7 +27,7 @@ const styles = {
     display: "flex",
     gap: "24px",
     alignItems: "center",
-    overflowX: "hidden",
+    overflow: "hidden",
   },
   buttonsBox: {
     display: "flex",
