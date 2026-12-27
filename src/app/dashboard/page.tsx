@@ -7,6 +7,7 @@ import ShopCollection from "./ShopCollection.tsx";
 import SellingProducts from "./SellingProducts.tsx";
 import Sale from "./Sale.tsx";
 import Footer from "./Footer.tsx";
+import Marquee from "../../components/marquee/Marquee.tsx";
 
 const styles = {
   container: {
@@ -38,6 +39,7 @@ export default function Page() {
   return (
     <Box>
       <DashboardLayout />
+      <Marquee />
       <Container sx={styles.container}>
         <Brands />
         <NewArrivals newProductsData={newProductsData} />
