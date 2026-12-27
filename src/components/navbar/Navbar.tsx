@@ -1,80 +1,56 @@
-import { Box, Typography } from "@mui/material";
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
+import { motion } from "motion/react";
+import { useCart } from "../../context/CartContext.tsx";
+
+const links = [
+  { to: "/", label: "Home" },
+  { to: "/products", label: "Products" },
+];
+
+const linkClass = ({ isActive }: { isActive: boolean }) =>
+  `text-sm font-medium transition-colors hover:text-black ${
+    isActive ? "text-black" : "text-neutral-500"
+  }`;
 
 export default function Navbar() {
-  const listItemData = [
-    { id: 1, label: "Home", to: "/" },
-    { id: 2, label: "Products", to: "/products" },
-    { id: 3, label: "Cart", to: "/cart" },
-  ];
-  const iconsData = [
-    { id: 1, src: '/icons/search.png', alt: "User" },
-    { id: 2, src: '/icons/user.png', alt: "Search" },
-    { id: 3, src: '/icons/cart.png', alt: "Cart" },
-    { id: 4, src: '/icons/setting.png', alt: "Settings" },
-  ];
-  const styles = {
-    appBar: {
-      width: "100%",
-    },
-    appBarContent: {
-      py: "18px",
-      maxWidth: "1120px",
-      margin: "auto",
-      display: "flex",
-      justifyContent: "space-between",
-      alignItems: "center",
-    },
-    logo: {
-      fontFamily: "Poppins",
-      fontSize: "24px",
-      fontWeight: "medium",
-      lineHeight: "24px",
-    },
-    listItems: {
-      display: "flex",
-      justifyContent: "center",
-      alignItems: "center",
-      gap: "40px",
-    },
-    list: {
-      fontFamily: "Poppins",
-      fontSize: "14px",
-      fontWeight: "medium",
-    },
-    link: {
-      textDecoration: "none",
-      color: "black",
-    },
-    icons: {
-      display: "flex",
-      gap: "16px",
-    },
-  };
+  const { items } = useCart();
+  const itemCount = items.reduce((total, item) => total + item.quantity, 0);
 
   return (
-    <Box sx={styles.appBar}>
-      <Box sx={styles.appBarContent}>
-        <Typography sx={styles.logo}>3legant.</Typography>
-        <Box sx={styles.listItems}>
-          {listItemData.map((list) => (
-            <Link to={list.to} key={list.id} style={styles.link}>
-              <Typography sx={styles.list}>{list.label}</Typography>
-            </Link>
+    <header className="sticky top-0 z-50 w-full border-b border-black/5 bg-white/60 backdrop-blur-xl">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+        <Link to="/" className="text-2xl font-semibold tracking-tight text-black">
+          Sonora.
+        </Link>
+
+        <div className="flex gap-6 sm:gap-10">
+          {links.map((link) => (
+            <NavLink key={link.to} to={link.to} end className={linkClass}>
+              {link.label}
+            </NavLink>
           ))}
-        </Box>
-        <Box sx={styles.icons}>
-          {iconsData.map((icon) => (
-            <img
-              key={icon.id}
-              src={icon.src}
-              alt={icon.alt}
-              style={{ cursor: "pointer" }}
-            />
-          ))}
-        </Box>
-      </Box>
-    </Box>
+        </div>
+
+        <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+          <Link
+            to="/cart"
+            className="flex items-center gap-2 rounded-full bg-black px-4 py-2 text-sm font-medium text-white"
+          >
+            Cart
+            {/* A new key on each change replays the bounce */}
+            <motion.span
+              key={itemCount}
+              initial={{ scale: 1.6 }}
+              animate={{ scale: 1 }}
+              transition={{ type: "spring", stiffness: 500, damping: 15 }}
+              className="grid h-5 min-w-5 place-items-center rounded-full bg-white px-1 text-xs text-black"
+            >
+              {itemCount}
+            </motion.span>
+          </Link>
+        </motion.div>
+      </nav>
+    </header>
   );
 }
