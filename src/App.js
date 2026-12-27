@@ -5,19 +5,22 @@ import DetailPage from "./app/dashboard/productDetails/DetailPage.tsx";
 import ProductPage from "./app/productPage/Page.tsx";
 import CartPage from "./app/dashboard/cart/Cart.tsx";
 import Footer from "./app/dashboard/Footer.tsx";
+import { CartProvider } from "../src/context/CartContext.tsx";
 
 function App() {
   return (
-    <BrowserRouter>
-      <Box>
-        <Routes>
-          <Route path="/" element={<Page />} />
-          <Route path="products" element={<ProductPage />} />
-          <Route path="/products/:id" element={<DetailPage />} />
-          <Route path="/cart" element={<CartPage />}></Route>
-        </Routes>
-      </Box>
-    </BrowserRouter>
+    <CartProvider>
+      <BrowserRouter>
+        <Box>
+          <Routes>
+            <Route path="/" element={<Page />} />
+            <Route path="products" element={<ProductPage />} />
+            <Route path="/products/:id" element={<DetailPage />} />
+            <Route path="/cart" element={<CartPage />}></Route>
+          </Routes>
+        </Box>
+      </BrowserRouter>
+    </CartProvider>
   );
 }
 
