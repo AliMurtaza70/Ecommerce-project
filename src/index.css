@@ -1,13 +1,21 @@
 @import "tailwindcss";
 
-body {
-  margin: 0;
-  font-family: "Poppins", sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Each name becomes a Tailwind class, e.g. bg-forest or font-display */
+@theme {
+  --color-forest: #173b2c;
+  --color-cream: #f3eee2;
+  --color-sand: #e5e0ce;
+  --color-sage: #a9bc9b;
+  --color-ink: #141712;
+  --color-lime: #d8f26a;
+
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-body: "Figtree", sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
 }
