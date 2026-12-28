@@ -23,7 +23,7 @@ export const products: Product[] = [
     category: "headphones",
     type: "Over-ear headphones",
     price: 299,
-    img: "/assets/products/halo.png",
+    img: "/assets/products/halo.webp",
     specs: {
       battery: "40 h",
       noiseCancelling: "Active",
@@ -36,7 +36,7 @@ export const products: Product[] = [
     category: "headphones",
     type: "Over-ear headphones",
     price: 299,
-    img: "/assets/products/halo-forest.png",
+    img: "/assets/products/halo-forest.webp",
     specs: {
       battery: "40 h",
       noiseCancelling: "Active",
@@ -49,7 +49,7 @@ export const products: Product[] = [
     category: "headphones",
     type: "On-ear headphones",
     price: 179,
-    img: "/assets/products/drift.png",
+    img: "/assets/products/drift.webp",
     specs: {
       battery: "30 h",
       noiseCancelling: "No",
@@ -62,7 +62,7 @@ export const products: Product[] = [
     category: "earbuds",
     type: "Wireless earbuds",
     price: 129,
-    img: "/assets/products/pebble.png",
+    img: "/assets/products/pebble.webp",
     specs: {
       battery: "6 h + 24 h case",
       noiseCancelling: "No",
@@ -76,7 +76,7 @@ export const products: Product[] = [
     category: "earbuds",
     type: "Stem earbuds",
     price: 179,
-    img: "/assets/products/pebble-pro.png",
+    img: "/assets/products/pebble-pro.webp",
     specs: {
       battery: "7 h + 28 h case",
       noiseCancelling: "Active",
@@ -90,7 +90,7 @@ export const products: Product[] = [
     category: "earbuds",
     type: "Sport earbuds",
     price: 149,
-    img: "/assets/products/stride.png",
+    img: "/assets/products/stride.webp",
     specs: {
       battery: "8 h + 32 h case",
       noiseCancelling: "No",
