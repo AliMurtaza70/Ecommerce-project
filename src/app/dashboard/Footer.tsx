@@ -18,7 +18,7 @@ const columns = [
 
 export default function Footer() {
   return (
-    <footer className="mt-16 w-full bg-forest text-cream md:mt-24">
+    <footer className="w-full bg-forest text-cream">
       <div className="mx-auto max-w-7xl px-6 py-14">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-[2fr_1fr_1fr]">
           <div className="col-span-2 md:col-span-1">
