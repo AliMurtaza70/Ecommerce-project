@@ -1,9 +1,7 @@
 import { Box, Container } from "@mui/material";
 import React, { useEffect, useState } from "react";
 import DashboardLayout from "../dashboard/layout.tsx";
-import Brands from "./components/brands/Brands.tsx";
 import NewArrivals from "./NewArrivals.tsx";
-import ShopCollection from "./ShopCollection.tsx";
 import SellingProducts from "./SellingProducts.tsx";
 import Sale from "./Sale.tsx";
 import Footer from "./Footer.tsx";
@@ -41,9 +39,7 @@ export default function Page() {
       <DashboardLayout />
       <Marquee />
       <Container sx={styles.container}>
-        <Brands />
         <NewArrivals newProductsData={newProductsData} />
-        <ShopCollection />
         <SellingProducts newProductsData={newProductsData} />
       </Container>
       <Sale newProductsData={newProductsData} />

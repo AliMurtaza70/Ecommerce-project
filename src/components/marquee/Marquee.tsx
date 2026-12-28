@@ -1,18 +1,14 @@
 import React from "react";
 import { motion, useReducedMotion } from "motion/react";
 
-const messages = [
-  "Free shipping available",
-  "Express delivery",
-  "Pick up option",
-  "Demo store",
-];
+const message = "Free shipping on orders over $200";
+const repeats = Array(6).fill(message);
 
 export default function Marquee() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className="overflow-hidden bg-black py-3 text-white">
+    <div className="overflow-hidden bg-forest py-3 text-cream">
       {/* Two equal halves: moving by one half loops without a visible jump */}
       <motion.div
         className="flex w-max"
@@ -25,12 +21,12 @@ export default function Marquee() {
             aria-hidden={half === 1}
             className="m-0 flex list-none p-0"
           >
-            {[...messages, ...messages].map((message, index) => (
+            {repeats.map((text, index) => (
               <li
                 key={index}
-                className="whitespace-nowrap px-8 text-sm font-medium uppercase tracking-widest"
+                className="whitespace-nowrap px-8 text-sm font-medium"
               >
-                {message}
+                {text}
               </li>
             ))}
           </ul>
