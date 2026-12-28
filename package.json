@@ -1,5 +1,5 @@
 {
-  "name": "my-react-project",
+  "name": "sonora",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -13,9 +13,10 @@
   "scripts": {
     "start": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev": "vite"
   },
-  "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
+  "description": "Demo audio store built with React and Vite",
   "keywords": [],
   "author": "",
   "license": "ISC",

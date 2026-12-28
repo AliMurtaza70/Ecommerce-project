@@ -15,9 +15,11 @@ A demo audio store built as a portfolio project. The brand, products, prices and
 React, TypeScript, Vite, React Router, Tailwind CSS and Motion.
 
 ## Run locally
+Needs Node.js 20.19+ or 22.12+.
+
 ```bash
-git clone -b redesign https://github.com/AliMurtaza70/Ecommerce-project.git
+git clone https://github.com/AliMurtaza70/Ecommerce-project.git
 cd Ecommerce-project
 npm install
-npm start
+npm run dev
 ```
