@@ -1,4 +1,3 @@
-import { Box } from "@mui/material";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Page from "./app/dashboard/page.tsx";
 import DetailPage from "./app/dashboard/productDetails/DetailPage.tsx";
@@ -15,7 +14,6 @@ function App() {
     <CartProvider>
       <BrowserRouter>
         <ScrollToTop />
-        <Box>
           <Routes>
             <Route path="/" element={<Page />} />
             <Route path="products" element={<ProductPage />} />
@@ -24,7 +22,6 @@ function App() {
             <Route path="/order-placed" element={<OrderPlaced />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
-        </Box>
         <CartDrawer />
       </BrowserRouter>
     </CartProvider>
