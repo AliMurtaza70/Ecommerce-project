@@ -81,7 +81,7 @@ export default function CartDrawer() {
                   <span>Subtotal</span>
                   <span>${subtotal}</span>
                 </div>
-                <Link to="/cart" onClick={close} className={primaryButton}>
+                <Link to="/checkout" onClick={close} className={primaryButton}>
                   Checkout
                 </Link>
               </>

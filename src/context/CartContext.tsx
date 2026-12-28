@@ -13,6 +13,7 @@ interface CartContextValue {
   addItem: (item: CartItem) => void;
   updateQuantity: (id: number, quantity: number) => void;
   removeItem: (id: number) => void;
+  clearCart: () => void;
   isDrawerOpen: boolean;
   setDrawerOpen: (isOpen: boolean) => void;
 }
@@ -63,9 +64,11 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     setItems((current) => current.filter((item) => item.id !== id));
   };
 
+  const clearCart = () => setItems([]);
+
   return (
     <CartContext.Provider
-      value={{ items, addItem, updateQuantity, removeItem, isDrawerOpen, setDrawerOpen }}
+      value={{ items, addItem, updateQuantity, removeItem, clearCart, isDrawerOpen, setDrawerOpen }}
     >
       {children}
     </CartContext.Provider>
