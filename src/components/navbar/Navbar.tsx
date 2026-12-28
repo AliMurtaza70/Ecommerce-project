@@ -10,7 +10,7 @@ const roundButton =
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { items } = useCart();
+  const { items, setDrawerOpen } = useCart();
   const itemCount = items.reduce((total, item) => total + item.quantity, 0);
 
   return (
@@ -35,7 +35,12 @@ export default function Navbar() {
 
           <div className="flex gap-2">
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.92 }}>
-              <Link to="/cart" aria-label={`Cart, ${itemCount} items`} className={roundButton}>
+              <button
+                type="button"
+                onClick={() => setDrawerOpen(true)}
+                aria-label={`Cart, ${itemCount} items`}
+                className={roundButton}
+              >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2" />
                 </svg>
@@ -51,7 +56,7 @@ export default function Navbar() {
                     {itemCount}
                   </motion.span>
                 )}
-              </Link>
+              </button>
             </motion.div>
 
             <button
@@ -68,7 +73,6 @@ export default function Navbar() {
         </nav>
       </header>
 
-        {/* Outside the header, because backdrop blur would trap a fixed child */}
       {isMenuOpen && <MobileMenu onClose={() => setIsMenuOpen(false)} />}
     </>
   );

@@ -13,9 +13,11 @@ interface CartContextValue {
   addItem: (item: CartItem) => void;
   updateQuantity: (id: number, quantity: number) => void;
   removeItem: (id: number) => void;
+  isDrawerOpen: boolean;
+  setDrawerOpen: (isOpen: boolean) => void;
 }
 
-const STORAGE_KEY = "cart";
+const STORAGE_KEY = "sonora-cart";
 const CartContext = createContext<CartContextValue | null>(null);
 
 const loadCart = (): CartItem[] => {
@@ -29,6 +31,8 @@ const loadCart = (): CartItem[] => {
 
 export function CartProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<CartItem[]>(loadCart);
+
+  const [isDrawerOpen, setDrawerOpen] = useState(false);
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
@@ -61,7 +65,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <CartContext.Provider
-      value={{ items, addItem, updateQuantity, removeItem }}
+      value={{ items, addItem, updateQuantity, removeItem, isDrawerOpen, setDrawerOpen }}
     >
       {children}
     </CartContext.Provider>
